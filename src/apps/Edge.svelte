@@ -46,8 +46,8 @@
     },
     {
       title: "Yashash",
-      image: "https://yashash.dev/favicon.webp",
-      link: "https://yashash.dev",
+      image: "https://yashash.com/me.webp",
+      link: "https://yashash.com",
     },
   ];
 </script>
